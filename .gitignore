@@ -1,0 +1,9 @@
+.godot/
+.DS_Store
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.zip
+.env*
+backup/

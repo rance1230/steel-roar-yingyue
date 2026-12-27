@@ -1,0 +1,14 @@
+--- 0.7.0/scripts/mission.gd
++++ 0.7.1/scripts/mission.gd
+@@ -89,6 +89,11 @@
+  last_gate=-1
+  stamps=0
+  current_mark=null
++ # A marker ID belongs only to the current sortie, even on a retry
++ # where the new layout has the same IDs and different target positions.
++ pinned=-1
++ guide_line.clear()
++ best=INF
+  spent=0.
+ func snap(g,raw,clearance=1.36):
+  var at=Vector2(raw[0],raw[1])

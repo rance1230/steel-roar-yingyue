@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108">
+  <!-- Themed launcher glyph. The opaque pieces are the tint mask. -->
+  <g fill="white" transform="translate(54 54) scale(.91) translate(-54 -54)">
+    <path d="M64 23A32 32 0 0 0 27 69C19 43 38 22 64 23Z"/>
+    <path d="M30 38L45 50L47 55L34 49Z M80 34L65 52L51 57L57 48Z"/>
+    <path d="M37 39L45 32L54 30L65 32L70 38L59 44L58 36L54 34L46 35L42 40L42 44Z"/>
+    <path fill-rule="evenodd" d="M45 40L48 37H54L56 39L54 49L50 55L47 49Z M48 42L49 46H52L53 41Z"/>
+    <path d="M33 52L46 58L47 61L34 56L36 63L40 65L44 75L36 70L31 61Z"/>
+    <path d="M52 60L68 54L64 63L59 66L61 74L56 78L56 68L58 63L65 57L52 63Z"/>
+    <path d="M70 50L78 45L77 57L74 64L66 71L62 67Z"/>
+    <path d="M40 62L49 65L55 64L53 71L50 73L45 72Z M46 75L52 76L52 82L47 81Z"/>
+  </g>
+</svg>

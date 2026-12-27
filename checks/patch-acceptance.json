@@ -1,0 +1,254 @@
+{
+  "build": {
+    "version": "0.7.1-sd",
+    "code": 47,
+    "sha256": "24a2e76a01aa19403992f41c2c017f14c78ce74dd351f28f1020cb84f236386b",
+    "release": 176508053,
+    "0.6.7": 145061858,
+    "0.6.0": 136499440,
+    "net_from_067": 31446195,
+    "net_from_060": 40008613,
+    "assets_and_libs": 391,
+    "models": 19,
+    "sites": 16,
+    "briefings": 16,
+    "pbr_maps_changed_and_packaged": 9,
+    "unchanged_base_sites_and_cards": 7,
+    "native_libraries_unchanged": true,
+    "changed_sources": [
+      "README.md",
+      "export_presets.cfg",
+      "scripts/mission.gd"
+    ],
+    "different_apk_entries": [
+      "AndroidManifest.xml",
+      "META-INF/ANDROIDD.RSA",
+      "META-INF/ANDROIDD.SF",
+      "META-INF/MANIFEST.MF",
+      "assets/.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn",
+      "assets/.godot/imported/box-wide.glb-063d4d3bd4206315a9b0954c1ec3f1c8.scn",
+      "assets/.godot/imported/building-a.glb-42c9e522e58f4c5553944b50eb93a1f4.scn",
+      "assets/.godot/imported/building-g.glb-f708c1a35caaf6b27713f423049bb1b7.scn",
+      "assets/.godot/imported/building-k.glb-6f412d797ba6e5791662462af8d82e47.scn",
+      "assets/.godot/imported/building-q.glb-67347e4c0ab90b9d62f0436bfee8ddde.scn",
+      "assets/.godot/imported/chimney-large.glb-00a6b4b4b748c0d9e41921f17b852a5d.scn",
+      "assets/.godot/imported/construction-barrier.glb-132975cf444366567f35874f7df4ded7.scn",
+      "assets/.godot/imported/detail-tank.glb-bc63dbfe1e16bbf52b3eda62a2d2c20e.scn",
+      "assets/.godot/imported/electricity-pole.glb-9d81cd698ac6749959a99c93515766e1.scn",
+      "assets/.godot/imported/light-curved.glb-b9f47d9744a5228a8bd212e38e7e773f.scn",
+      "assets/.godot/imported/machine-connection-pipe.glb-711db4b6ac90258fbf6807bc7a3f4589.scn",
+      "assets/.godot/imported/machine-fortified.glb-2e71b77e42bcb9d1fefb3c8f064c851f.scn",
+      "assets/.godot/imported/pipe-large-valve.glb-6fecad09ed4d4a2dd6d0247b7ee01d1f.scn",
+      "assets/assets.sparsepck",
+      "assets/scripts/mission.gdc"
+    ],
+    "net_from_070": 0
+  },
+  "previous_qa": "acceptance.json",
+  "regression": {
+    "armory": "TOTAL FAILURES 0",
+    "battle": "CHECKS 53595 FAILURES 0",
+    "controller-check": "CHECKS 42 FAILURES 0",
+    "flip": "TOTAL FAILURES 0",
+    "handoff": "CHECKS 33 FAILURES 0",
+    "progression": "AUTOPLAY FAILURES 0",
+    "systems": "CHECKS 161 FAILURES 0",
+    "duel": "W2 CHECKS 202 FAILURES 0",
+    "rounds-logic": "W2 CHECKS 21 FAILURES 0",
+    "qa": "W1 CHECKS 382 FAILURES 0",
+    "drills": "ACTION CHECKS 315 FAILURES 0",
+    "counterplay_edges": "COUNTERPLAY 880 FAILURES 0",
+    "escort_trials": "ESCORT CHECKS 160 FAILURES 0"
+  },
+  "nav": {
+    "reproduce_old_stale_observations": 99,
+    "after": 0,
+    "checks": 421
+  },
+  "additional_checks": 1943,
+  "progression": {
+    "by_group": {
+      "rookie": {
+        "slot": 3,
+        "difficulty": 0,
+        "wins": 48,
+        "kills": 715,
+        "breaks": 55,
+        "commands": 55,
+        "alt": 55,
+        "pincer": 0,
+        "flanks": 0,
+        "formations": 0,
+        "rounds": 107,
+        "bonus": 43
+      },
+      "solo": {
+        "slot": 3,
+        "difficulty": 1,
+        "wins": 48,
+        "kills": 708,
+        "breaks": 109,
+        "commands": 108,
+        "alt": 38,
+        "pincer": 0,
+        "flanks": 0,
+        "formations": 75,
+        "rounds": 215,
+        "bonus": 41
+      },
+      "wing": {
+        "slot": 4,
+        "difficulty": 1,
+        "wins": 48,
+        "kills": 801,
+        "breaks": 96,
+        "commands": 94,
+        "alt": 29,
+        "pincer": 84,
+        "flanks": 36,
+        "formations": 70,
+        "rounds": 116,
+        "bonus": 40
+      },
+      "heavy": {
+        "slot": 5,
+        "difficulty": 1,
+        "wins": 48,
+        "kills": 770,
+        "breaks": 90,
+        "commands": 89,
+        "alt": 18,
+        "pincer": 78,
+        "flanks": 29,
+        "formations": 76,
+        "rounds": 103,
+        "bonus": 41
+      },
+      "swift": {
+        "slot": 6,
+        "difficulty": 1,
+        "wins": 48,
+        "kills": 776,
+        "breaks": 93,
+        "commands": 92,
+        "alt": 20,
+        "pincer": 77,
+        "flanks": 40,
+        "formations": 73,
+        "rounds": 111,
+        "bonus": 37
+      },
+      "veteran": {
+        "slot": 3,
+        "difficulty": 2,
+        "wins": 48,
+        "kills": 690,
+        "breaks": 120,
+        "commands": 119,
+        "alt": 41,
+        "pincer": 0,
+        "flanks": 0,
+        "formations": 88,
+        "rounds": 235,
+        "bonus": 42
+      },
+      "elite": {
+        "slot": 4,
+        "difficulty": 3,
+        "wins": 48,
+        "kills": 786,
+        "breaks": 108,
+        "commands": 108,
+        "alt": 33,
+        "pincer": 88,
+        "flanks": 55,
+        "formations": 91,
+        "rounds": 133,
+        "bonus": 38
+      },
+      "ace": {
+        "slot": 6,
+        "difficulty": 4,
+        "wins": 48,
+        "kills": 743,
+        "breaks": 104,
+        "commands": 103,
+        "alt": 25,
+        "pincer": 86,
+        "flanks": 41,
+        "formations": 90,
+        "rounds": 129,
+        "bonus": 42
+      }
+    },
+    "stages": 384,
+    "cycles": 24,
+    "won": 384,
+    "smallest_enemy_count": 2,
+    "totals": {
+      "kills": 5989,
+      "breaks": 775,
+      "commands": 768,
+      "alt": 259,
+      "pincer": 413,
+      "flanks": 201,
+      "formations": 563,
+      "rounds": 1149,
+      "bonus": 324
+    }
+  },
+  "fresh_solo": {
+    "settings": "no accumulated upgrades or equipment, difficulty 1",
+    "won": 46,
+    "total": 48,
+    "losses": [
+      [
+        "s",
+        7,
+        "HP"
+      ],
+      [
+        "s",
+        16,
+        "HP"
+      ]
+    ]
+  },
+  "matches_base_per_stage": 432,
+  "detour_rescued_all": 3,
+  "identical_demo_frames_across_versions": 2615,
+  "desktop_2400x1080": {
+    "cases": 9,
+    "checks": 244,
+    "firing_while_touching": 6,
+    "shield_breaks": 3,
+    "solo": 5,
+    "paired": 4,
+    "triggered": 9
+  },
+  "guide": {
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "views": 54,
+    "tracks": 16,
+    "position_samples": 2615,
+    "offline": true
+  },
+  "device_upgrade": {
+    "device": "22021211RC",
+    "previous": "0.7.0-sd",
+    "version": "0.7.1-sd",
+    "code": 47,
+    "same_first_install": true,
+    "files_compared": 4,
+    "same_save_and_config_files": true,
+    "installed_apk_sha256_matches": true,
+    "method": "adb install --user 0 --no-incremental -r"
+  },
+  "android_foreground_test": "0.7.0-sd only. See phone/live1/result.json. No verified pursuit, sustained temperature, FPS or controller result on build 47."
+}

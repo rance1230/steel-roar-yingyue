@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "author": "Kenney",
+      "title": "Sci-fi Sounds",
+      "license": "CC0-1.0",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "files": [
+        "doorOpen_000.ogg",
+        "doorClose_000.ogg",
+        "laserSmall_000.ogg",
+        "laserLarge_000.ogg",
+        "laserRetro_000.ogg",
+        "thrusterFire_000.ogg",
+        "explosionCrunch_000.ogg",
+        "explosionCrunch_003.ogg",
+        "lowFrequency_explosion_000.ogg",
+        "forceField_000.ogg"
+      ],
+      "changes": "Unmodified source files; runtime pitch, gain, duration and layering.",
+      "sha256": {
+        "doorOpen_000.ogg": "5b7e07eccd4413ad9ef3720c2d14f9cc699f4c50111e9b2f48bd60e6f1a164c3",
+        "doorClose_000.ogg": "c9134651ebbd7c016f90393aee495ff8120bd343bb7569b689a7506987ebd6c2",
+        "laserSmall_000.ogg": "72b589eadd41781257ac859e4f4d030222e623390e4a1a83f6d05329a6e026f1",
+        "laserLarge_000.ogg": "a56d95794cd732d6c2d66ce488c14cf557fe526c282897c9a77675c2bd9b77e6",
+        "laserRetro_000.ogg": "2a203a007d24cc7e607eb8bec1d86bedba7f551911217ce2c4c1f31393aed32c",
+        "thrusterFire_000.ogg": "0fdc474d93f209debf1fc4ea77765a669dcb7676db31b4d8a0a509685bccf374",
+        "explosionCrunch_000.ogg": "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69",
+        "explosionCrunch_003.ogg": "8c7197bb3a1c504690319c3abe0e62a5423ee246dd70caab57963d0b7aa8144f",
+        "lowFrequency_explosion_000.ogg": "3cb48d86dab63140cfb9aaeea4d4a6846abaca5831d157d8adbec0490da26343",
+        "forceField_000.ogg": "c2916f2a062c8ddd1aca2826d134fe90847037db31342726ffb0f9097afe339c"
+      }
+    },
+    {
+      "author": "HydroGene",
+      "title": "JRPG Epic Rock Battle Theme #1 (loop)",
+      "license": "CC0-1.0",
+      "page": "https://opengameart.org/content/jrpg-epic-rock-battle-theme-1",
+      "files": [
+        "battle-loop.mp3"
+      ],
+      "changes": "Unmodified source file; decoded and looped in Web Audio.",
+      "sha256": {
+        "battle-loop.mp3": "006be3310cb9a2612384b99d8087035904eaad45f285a4f74170ff7ec6ca7f81"
+      }
+    }
+  ],
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+}
