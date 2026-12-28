@@ -22,6 +22,8 @@
 | 影月 S · 高速型 | 双轻机枪 | 4 发 | 展翼绕后，双枪可分别锁定两台敌机，单目标时集中火力 |
 | 影月 H · 重装型 | 双手重型散弹枪 | 10 发 | 履带滑行，利用散射覆盖多个目标，提前为长冷却齐射选位 |
 
+战斗中点右上角的僚机指令，可切换前锋、防守和均衡。前锋主动吸引火力，防守靠近主机拦截来袭攻击，均衡会随战况切换任务。
+
 ## 从盾反到双机追击
 
 | 打断领队的蓄力 | 僚机侧击形成交叉火力 |
@@ -72,3 +74,13 @@
 [384 局桌面脚本回归](checks/384.csv) 中全局有效侧击 305/418，第 11 关为 [21/27](checks/stage11.csv)，结算截断 0 次。[两组同种子对照](checks/matched.csv) 的五档最低 HP 中位数逐档下降。[延迟追击测试](checks/delayed.csv) 单列统计。13 套桌面测试通过。
 
 以上截图均来自 RC54 桌面渲染，部分场景采用固定摆位。Android 真机持续帧率、手柄延迟和真人难度体感仍待验证。本次更新为源码与文档，旧版下载见 [v0.7.1 历史发行页](https://github.com/rance1230/steel-roar-yingyue/releases/tag/v0.7.1)。
+
+## 许可与素材
+
+本项目原创代码和配套技术文档采用 [MIT License](LICENSE)。机体模型、原画、截图、音乐及音效等美术与音频资产不在代码的 MIT 授权范围内。复用时请按[素材清单](game-080/assets/credits.txt)和[音频来源](game-080/assets/audio/CREDITS.md)分别核对。
+
+| 来源 | 使用范围 | 许可 |
+|---|---|---|
+| NVIDIA SimReady Assets | 对漆面、橡胶、钢材等贴图缩放、调色后混入材质图集 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [来源及修改说明](game-080/assets/credits.txt) |
+| Kenney、Poly Haven 及署名清单中的 CC0 录音 | 场景、地表、粒子与部分音效 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Noto Sans SC | 界面字体 | [SIL Open Font License](game-080/assets/fonts/OFL.txt) |
