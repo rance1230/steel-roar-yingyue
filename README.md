@@ -2,6 +2,8 @@
 
 **0.8.0-sd · RC54**　|　Android ARM64　|　Godot 4.7.2　|　OpenGL ES 3
 
+[下载 Android 升级包 · RC54](https://github.com/rance1230/steel-roar-yingyue/releases/download/v0.8.0-rc54/SteelRoar-SD-0.8.0-rc54.apk) · [发行说明和 SHA-256](https://github.com/rance1230/steel-roar-yingyue/releases/tag/v0.8.0-rc54)
+
 驾驶影月机甲，在十六个战场上完成拦截、护送、救援和突围。敌军开始夹击时，盯住金色双箭头标出的领队。你可以打断它的蓄力，也可以等炮弹逼近再举盾反射，指挥僚机绕到侧面还击。
 
 ![影月 SD 机库，左侧可切换三种机体，右侧进入教学、练习和战役](docs/screens/hangar.png)
@@ -73,7 +75,7 @@
 
 [384 局桌面脚本回归](checks/384.csv) 中全局有效侧击 305/418，第 11 关为 [21/27](checks/stage11.csv)，结算截断 0 次。[两组同种子对照](checks/matched.csv) 的五档最低 HP 中位数逐档下降。[延迟追击测试](checks/delayed.csv) 单列统计。13 套桌面测试通过。
 
-以上截图均来自 RC54 桌面渲染，部分场景采用固定摆位。Android 真机持续帧率、手柄延迟和真人难度体感仍待验证。本次更新为源码与文档，旧版下载见 [v0.7.1 历史发行页](https://github.com/rance1230/steel-roar-yingyue/releases/tag/v0.7.1)。
+以上截图均来自 RC54 桌面渲染，部分场景采用固定摆位。Android 真机持续帧率、手柄延迟和真人难度体感仍待验证。旧版下载见 [v0.7.1 历史发行页](https://github.com/rance1230/steel-roar-yingyue/releases/tag/v0.7.1)。
 
 ## 许可与素材
 
